@@ -2,20 +2,24 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Accessing Property Values 6</title>
+    <title>Bracket Notations</title>
 </head>
 <body>
 
 <script>
 
     let car = {
+
+        engine: "V-6",
+
         seats: "cloth",
-        engine: "V-6"
-    };
 
-    let s = "seats";
-    window.alert(car[sts]);  // works
+        show_features: function (){
+            window.alert("car: " + seats + " seats, engine: " + engine + ". ");
+        }
+    }
 
+    car.show_features();
 
 </script>
 
