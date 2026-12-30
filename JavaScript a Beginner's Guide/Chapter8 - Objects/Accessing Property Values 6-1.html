@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Accessing Property Values</title>
+
+</head>
+<body>
+
+<script>
+
+    let car = {
+
+        seats: "cloth",
+        engine: "V-6"
+
+    };
+
+    let s = "seats";
+
+    function show_seats_type(sts) {
+        window.alert(car[sts]);   // undefined
+    }
+
+    show_seats_type(s);
+
+</script>
+
+</body>
+</html>
